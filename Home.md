@@ -1,5 +1,5 @@
 Welcome to the Titanic-dataset wiki!
-![]"(C:\Users\91994\Downloads\Titanic\Screenshots\Screenshot (5).png"
+(![]"C:\Users\91994\Downloads\Titanic\Screenshots\Screenshot (5).png"
 "C:\Users\91994\Downloads\Titanic\Screenshots\Screenshot (6).png"
 "C:\Users\91994\Downloads\Titanic\Screenshots\Screenshot (7).png"
 "C:\Users\91994\Downloads\Titanic\Screenshots\Screenshot (8).png"
